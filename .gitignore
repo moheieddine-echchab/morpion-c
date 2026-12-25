@@ -1,0 +1,22 @@
+# Binaires et objets
+/morpion
+/tests/test_morpion
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+
+# Débogage / couverture
+*.dSYM/
+*.gcov
+*.gcda
+*.gcno
+core
+
+# Éditeurs et OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
